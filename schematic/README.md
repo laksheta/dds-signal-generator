@@ -6,6 +6,8 @@ Use 3.3 V logic and supply for both breakouts, and route the AD9833 output throu
 
 [![Open full-size wiring schematic](wiring.svg)](wiring.svg)
 
+[Run the LTspice model or view its screenshot](ltspice/README.md)
+
 ## Connections
 
 | From | To | Notes |

@@ -8,6 +8,7 @@ A small bench signal generator with frequency control, sine, triangle and square
 
 ## Project files
 
+- [LTspice simulation](schematic/ltspice/README.md) with an editable schematic, screenshot, and reference measurements
 - [Bill of materials](bom/README.md) with quantities, prices and purchase links
 - [Wiring schematic](schematic/README.md) with pin connections and checks
 - [Visual overview](visuals/README.md) with its full-size drawing
