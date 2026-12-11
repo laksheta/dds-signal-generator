@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" viewBox="0 0 900 380" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">DDS Signal Generator — Bench front panel</title><desc id="desc">Display the active waveform and frequency. Use the encoder to adjust and select.</desc>
+<defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L12 6L0 12Z" fill="#6b418d"/></marker></defs>
+<rect x="1" y="1" width="898" height="378" rx="16" fill="#fff" stroke="#b7c9d5"/>
+<rect x="1" y="1" width="898" height="7" rx="3" fill="#6b418d"/>
+<text x="28" y="44" fill="#16283a" font-size="26" font-weight="700">Bench front panel</text>
+<text x="28" y="69" fill="#42596d" font-size="15">Display the active waveform and frequency. Use the encoder to adjust and select.</text>
+<rect x="73" y="105" width="753" height="188" rx="15" fill="#e6edf2" stroke="#16283a" stroke-width="1.6"/>
+<rect x="111" y="134" width="340" height="130" rx="9" fill="#182a3c" stroke="#182a3c" stroke-width="1.6"/>
+<text x="134" y="164" font-size="16" fill="#c0cce0" text-anchor="start" font-weight="700">SINE</text>
+<text x="134" y="215" font-size="36" fill="#fff" text-anchor="start" font-weight="700">1.000 kHz</text>
+<path d="M311 226C327 226 327 205 343 205S359 247 375 247 391 226 407 226" fill="none" stroke="#e4b7fe" stroke-width="3"/>
+<circle cx="567" cy="192" r="45" fill="#f7fafc" stroke="#16283a" stroke-width="1.8"/>
+<circle cx="567" cy="192" r="34" fill="none" stroke="#b9c9d5" stroke-width="1.8"/>
+<polyline points="567,157 567,174" fill="none" stroke="#6b418d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="731" cy="192" r="27" fill="white" stroke="#16283a" stroke-width="1.8"/>
+<circle cx="731" cy="192" r="10" fill="#16283a" stroke="none" stroke-width="1.8"/>
+<polyline points="280,291 280,316" fill="none" stroke="#42596d" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<text x="280" y="342" font-size="16" fill="#16283a" text-anchor="middle" font-weight="700">OLED readout</text>
+<polyline points="567,291 567,316" fill="none" stroke="#42596d" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<text x="567" y="342" font-size="16" fill="#16283a" text-anchor="middle" font-weight="700">Push + turn encoder</text>
+<polyline points="731,291 731,316" fill="none" stroke="#42596d" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<text x="731" y="342" font-size="16" fill="#16283a" text-anchor="middle" font-weight="700">BNC out</text>
+</svg>

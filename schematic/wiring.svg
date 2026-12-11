@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="482" viewBox="0 0 900 482" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">DDS Signal Generator — DDS module wiring</title><desc id="desc">All digital connections are 3.3 V • BNC output is for a high-impedance load</desc>
+<defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L12 6L0 12Z" fill="#6b418d"/></marker></defs>
+<rect x="1" y="1" width="898" height="480" rx="16" fill="#fff" stroke="#b7c9d5"/>
+<rect x="1" y="1" width="898" height="7" rx="3" fill="#6b418d"/>
+<text x="28" y="44" fill="#16283a" font-size="26" font-weight="700">DDS module wiring</text>
+<text x="28" y="69" fill="#42596d" font-size="15">All digital connections are 3.3 V • BNC output is for a high-impedance load</text>
+<rect x="35" y="112" width="211" height="315" rx="8" fill="#f6f9fc" stroke="#b7c9d5" stroke-width="1.6"/>
+<text x="56" y="139" font-size="16" fill="#16283a" text-anchor="start" font-weight="700">U1 · RP2040 Pico</text>
+<rect x="464" y="109" width="188" height="125" rx="8" fill="#f6f9fc" stroke="#b7c9d5" stroke-width="1.6"/>
+<text x="484" y="133" font-size="16" fill="#16283a" text-anchor="start" font-weight="700">U2 · AD9833</text>
+<rect x="464" y="239" width="188" height="62" rx="8" fill="#f6f9fc" stroke="#b7c9d5" stroke-width="1.6"/>
+<text x="549" y="272" font-size="16" fill="#16283a" text-anchor="start" font-weight="700">DS1 · OLED</text>
+<rect x="464" y="313" width="188" height="85" rx="8" fill="#f6f9fc" stroke="#b7c9d5" stroke-width="1.6"/>
+<text x="549" y="357" font-size="16" fill="#16283a" text-anchor="start" font-weight="700">ENC1</text>
+<text x="221" y="171" font-size="14" fill="#42596d" text-anchor="end" font-weight="500">GP18</text>
+<polyline points="246,166 464,166" fill="none" stroke="#16283a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="464" cy="166" r="3" fill="#16283a" stroke="none" stroke-width="1.8"/>
+<text x="484" y="171" font-size="14" fill="#42596d" text-anchor="start" font-weight="500">SCLK</text>
+<text x="221" y="197" font-size="14" fill="#42596d" text-anchor="end" font-weight="500">GP19</text>
+<polyline points="246,192 464,192" fill="none" stroke="#16283a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="464" cy="192" r="3" fill="#16283a" stroke="none" stroke-width="1.8"/>
+<text x="484" y="197" font-size="14" fill="#42596d" text-anchor="start" font-weight="500">SDATA</text>
+<text x="221" y="223" font-size="14" fill="#42596d" text-anchor="end" font-weight="500">GP17</text>
+<polyline points="246,218 464,218" fill="none" stroke="#16283a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="464" cy="218" r="3" fill="#16283a" stroke="none" stroke-width="1.8"/>
+<text x="484" y="223" font-size="14" fill="#42596d" text-anchor="start" font-weight="500">FSYNC</text>
+<text x="221" y="260" font-size="14" fill="#42596d" text-anchor="end" font-weight="500">GP4</text>
+<polyline points="246,255 464,255" fill="none" stroke="#16283a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="464" cy="255" r="3" fill="#16283a" stroke="none" stroke-width="1.8"/>
+<text x="484" y="260" font-size="14" fill="#42596d" text-anchor="start" font-weight="500">SDA</text>
+<text x="221" y="286" font-size="14" fill="#42596d" text-anchor="end" font-weight="500">GP5</text>
+<polyline points="246,281 464,281" fill="none" stroke="#16283a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="464" cy="281" r="3" fill="#16283a" stroke="none" stroke-width="1.8"/>
+<text x="484" y="286" font-size="14" fill="#42596d" text-anchor="start" font-weight="500">SCL</text>
+<text x="221" y="334" font-size="14" fill="#42596d" text-anchor="end" font-weight="500">GP10</text>
+<polyline points="246,329 464,329" fill="none" stroke="#16283a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="464" cy="329" r="3" fill="#16283a" stroke="none" stroke-width="1.8"/>
+<text x="484" y="334" font-size="14" fill="#42596d" text-anchor="start" font-weight="500">A</text>
+<text x="221" y="360" font-size="14" fill="#42596d" text-anchor="end" font-weight="500">GP11</text>
+<polyline points="246,355 464,355" fill="none" stroke="#16283a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="464" cy="355" r="3" fill="#16283a" stroke="none" stroke-width="1.8"/>
+<text x="484" y="360" font-size="14" fill="#42596d" text-anchor="start" font-weight="500">B</text>
+<text x="221" y="386" font-size="14" fill="#42596d" text-anchor="end" font-weight="500">GP12</text>
+<polyline points="246,381 464,381" fill="none" stroke="#16283a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="464" cy="381" r="3" fill="#16283a" stroke="none" stroke-width="1.8"/>
+<text x="484" y="386" font-size="14" fill="#42596d" text-anchor="start" font-weight="500">Push</text>
+<polyline points="652,166 670,166" fill="none" stroke="#16283a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<polyline points="670,166 689.95,166 697.3,160 706.75,172 716.2,160 725.65,172 735.1,160 744.55,172 754,166 775,166" fill="none" stroke="#16283a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="722.5" y="155" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">R1 · 1 kΩ</text>
+<polyline points="775,166 804,166" fill="none" stroke="#16283a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="804" y="138" width="66" height="57" rx="8" fill="#f6f9fc" stroke="#b7c9d5" stroke-width="1.6"/>
+<text x="837" y="173" font-size="16" fill="#16283a" text-anchor="middle" font-weight="700">BNC</text>
+<text x="659" y="192" font-size="14" fill="#42596d" text-anchor="start" font-weight="500">OUT</text>
+<text x="54" y="415" font-size="14" fill="#42596d" text-anchor="start" font-weight="500">USB power</text>
+<text x="35" y="451" font-size="14" fill="#42596d" text-anchor="start" font-weight="500">Pico 3V3 → AD9833 VCC + OLED VCC. Common ground → modules, encoder and BNC shield.</text>
+</svg>
