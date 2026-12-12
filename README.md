@@ -1,17 +1,15 @@
 # DDS Signal Generator
 
-A small bench signal generator with frequency control, sine, triangle and square output, an OLED and a rotary encoder. A Pico-compatible RP2040 board programs the AD9833 DDS over SPI.
+A small bench signal generator with frequency control, sine, triangle and square output, an OLED and a rotary encoder. A Pico-compatible RP2040 board programs the AD9833 DDS over SPI. Parts for the base build cost about **Rp174.000–217.500** before shipping and tools.
 
-![Project overview](visuals/overview.svg)
-
-**Parts budget** Rp174.000–217.500 for the base build, before shipping and tools. See the BOM for price sources.
+[![Bench signal generator with an RP2040 controller, AD9833 module, OLED, and rotary encoder](visuals/overview.svg)](visuals/README.md)
 
 ## Project files
 
-- [LTspice simulation](schematic/ltspice/README.md) with an editable schematic, screenshot, and reference measurements
-- [Bill of materials](bom/README.md) with quantities, prices and purchase links
-- [Wiring schematic](schematic/README.md) with pin connections and checks
-- [Visual overview](visuals/README.md) with its full-size drawing
+- [Visual overview](visuals/README.md) of the signal generator and its controls
+- [Bill of materials](bom/README.md) with quantities, prices, and purchase links
+- [Wiring schematic](schematic/README.md) for the RP2040, AD9833, OLED, and encoder
+- [LTspice simulation](schematic/ltspice/README.md) of the output stage, with a screenshot and reference measurements
 
 ## First build
 
