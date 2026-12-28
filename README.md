@@ -15,3 +15,8 @@ The output stage is modeled in LTspice. The first version targets roughly 10 Hzâ
 - [LTspice output model](schematic/ltspice/README.md)
 - [Build and test plan](tests/README.md)
 - [Bill of materials](bom/README.md)
+
+---
+
+**Created by** kl Â· [krishnalaksheta@gmail.com](mailto:krishnalaksheta@gmail.com)  
+**Generated with** AI: Codex (OpenAI)
