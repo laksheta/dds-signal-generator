@@ -19,4 +19,4 @@ The output stage is modeled in LTspice. The first version targets roughly 10 Hzâ
 ---
 
 **Created by** kl Â· [krishnalaksheta@gmail.com](mailto:krishnalaksheta@gmail.com)  
-**Generated with** AI: Codex (OpenAI)
+**Generated with** AI: Codex (OpenAI), Gemini (Google)
